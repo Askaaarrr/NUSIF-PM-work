@@ -1,7 +1,7 @@
 # NUSIF portfolio management notebooks
 
-Notebooks I use as Portfolio Manager of the Nazarbayev University Student Investment Fund (NUSIF) to size
-positions, measure risk and check the portfolio against mean-variance theory.
+Notebooks I built for the Nazarbayev University Student Investment Fund (NUSIF), first as Portfolio Manager and
+now as President, to size positions, measure risk and check the portfolio against mean-variance theory.
 
 | Notebook | What it does |
 |---|---|
